@@ -1,3 +1,5 @@
+
+
 <h1 align="center">
   <a href="https://formify.vercel.app/" target="_blank">
     <img src="public/images/logo.svg" width="130" alt="Formify" />
@@ -144,4 +146,4 @@ Formify app starts running locally with your set database and other details
 
 ## License
 
-Formify is distributed using the MIT License. Check the [License details](https://github.com/Basharath/FormEasy/blob/master/LICENSE).
+Formify is distributed using the MIT License. Check the [License details](https://github.com/Basharath/Formify/blob/master/LICENSE).
